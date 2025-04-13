@@ -5,6 +5,10 @@
 
 ### **Detail**
 
+[Desain Platform Web](linkfigma)
+
+[Desain Platform Mobile/iOS](linkfigma)
+
 [Prototipe Web](link)
 
 [Diagram dan Flow Inkura](link)
