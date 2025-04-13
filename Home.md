@@ -350,14 +350,14 @@ Mantap banget tabel perbandingannya! Udah sangat kuat dan informatif. Aku bantu 
 |----------------------------------------------|----------------------------------------------------------|
 | Banyak Format (Komik, Novel, Zine, dll)    | Biasanya fokus ke 1 format saja                         |
 | Monetisasi Terbuka & Fleksibel             | Terbatas, sistem tertutup, atau harus lewat agensi     |
-| Fokus Kreator Lokal                        | Konten lokal unggul, bukan sekadar terjemahan luar     |
+| Fokus Kreator Lokal sambil menikmati karya luar                       | Sekadar terjemahan luar yang bahkan tidak menguntungkan siapapun selain pemilik platform     |
 | Sistem Translator Legal Berbayar & Aman    | Fan translation = ilegal / sering ditake down          |
 | Event & Komunitas Aktif                    | Tidak semua punya fitur komunitas internal             |
 | Sistem Ranking & Eksposure Otomatis        | Punya algoritma untuk dorong kreator baru              |
 | Rencana Penayangan Anime & Drama Legal     | Tidak semua platform mendukung konten video legal      |
 | Zine & Kolaborasi Komunitas                | Jarang ada yang dukung karya kolaboratif tematik       |
 | Sistem Donasi Langsung ke Kreator/Translator| Umumnya tidak tersedia secara langsung di platform     |
-| Bisa Ajukan Lisensi Terjemahan Sendiri     | Translator bisa bantu ajukan lisensi legal             |
+| Bisa Ajukan Lisensi Terjemahan Sendiri     | Translator tidak punya lisensi legal, ini merugikan kreator asli             |
 | Premium Chapter Bisa Pakai Iklan (Flexible)| Monetisasi tidak harus 100% berbayar/koin              |
 
 ---
