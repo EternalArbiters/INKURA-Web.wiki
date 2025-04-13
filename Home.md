@@ -17,7 +17,7 @@ Desain Logo Inkura 2
 
 [Prototipe Web](link)
 
-[Diagram dan Flow Inkura](link)
+[Diagram dan Flow Inkura](https://github.com/EternalArbiters/INKURA-Web/wiki/Diagram-dan-Flow-Inkura)
 
 ---
 
