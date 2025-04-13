@@ -5,6 +5,8 @@
 
 ### **Detail**
 
+[Desain Logo Inkura](D:\inkura.png)
+
 [Desain Platform Web](linkfigma)
 
 [Desain Platform Mobile/iOS](linkfigma)
