@@ -228,31 +228,32 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    A[Daftar Sebagai Translator] --> B[Verifikasi & Seleksi Awal]
+    A[Daftar Sebagai Translator] --> B[Verifikasi - Seleksi Awal]
     B --> C[Lihat Daftar Proyek Tersedia]
     C --> D[Pilih Proyek Terjemahan yang Diinginkan]
-    D --> E[Akses Materi Asli (HD Scan, Naskah)]
-    E --> F[Terjemahkan via Tools / Offline]
+    D --> E[Akses Materi Asli - HD Scan - Naskah]
+    E --> F[Terjemahkan via Tools/Offline]
     F --> G[Upload Hasil Terjemahan]
-    G --> H[Proses Revisi & QC (Jika Ada)]
+    G --> H[Proses Revisi - QC - Jika Ada]
     H --> I[Chapter Terbit]
     I --> J[Terima Donasi dari Pembaca]
-    J --> K[Statistik Views & Donasi]
+    J --> K[Statistik Views - Donasi]
 
 ```
 
-### **Admin Flow**
+### **Admin Journey Flow**
 
 ```mermaid
 flowchart TD
-    A[Login Admin Panel] --> B[Verifikasi User Baru (Kreator / Translator)]
-    B --> C[Review & Approve Karya Baru]
-    C --> D[Moderasi Komentar / Laporan]
-    D --> E[Kelola Lisensi Proyek (Minta / Validasi / Atur Kontrak)]
+    A[Login Admin Panel] --> B[Verifikasi User Baru - Kreator/Translator]
+    B --> C[Review - Approve Karya Baru]
+    C --> D[Moderasi Komentar/Laporan]
+    D --> E[Kelola Lisensi Proyek - Minta/Validasi/Atur Kontrak]
     E --> F[Atur Gembok Harga untuk Karya Lisensi]
-    F --> G[Manajemen Event & Kontes Komunitas]
+    F --> G[Manajemen Event - Kontes Komunitas]
     G --> H[Analisis Statistik Platform]
-    H --> I[Update Status Proyek (Aktif / Pending / Selesai)]
+    H --> I[Update Status Proyek - Aktif/Pending/Selesai]
+
 ```
 
 ---
@@ -261,9 +262,61 @@ flowchart TD
 
 ### **Content Publishing Flow**
 
+
+```mermaid
+flowchart TD
+    A[Upload Karya Baru] --> B[Set Status: Draf / Siap Terbit]
+    B --> C[Review Mandiri atau Peer Review]
+    C --> D[Tambahkan Metadata: Genre, Tag, Thumbnail]
+    D --> E[Atur Monetisasi: Gratis / Gembok / Donasi]
+    E --> F[Publish ke Platform]
+    F --> G[Chapter Tampil di Halaman Karya]
+    G --> H[Notifikasi ke Follower & Tampil di Beranda]
+    H --> I[Update Konten: Edit Info / Tambah Chapter Baru]
+    I --> J[Statistik Views, Likes, Komentar, Donasi]
+
+```
+
 ### **Licensed Content Flow**
 
+```mermaid
+flowchart TD
+    A[Dapatkan Lisensi Resmi dari Penerbit / Studio] --> B[Terima Materi Asli / Master File]
+
+    %% Konten Tertulis -Komik / Novel-
+    B --> C1[Bagi ke Translator Komik / Novel]
+    C1 --> D1[Proses Terjemahan & QC]
+    D1 --> E1[Review Final oleh Tim Inkura]
+    E1 --> F1[Publish Chapter ke Platform]
+
+    %% Anime / Drama - Jalur Mitra
+    B --> C2[Mitra Resmi Tangani Subtitel]
+    C2 --> D2[Inkura Terima Video Final Ber-subtitel]
+    D2 --> E2[Publish ke Platform]
+
+    %% Anime / Drama - Jalur Translator Inkura
+    B --> C3[Bagi ke Translator]
+    C3 --> D3[Proses Subtitle + Timing + QC]
+    D3 --> E3[Integrasi Video + Review Akhir]
+    E3 --> F3[Publish ke Platform]
+
+```
+
 ### **Content Moderation Flow**
+
+```mermaid
+flowchart TD
+    A[Konten Baru Diunggah / Diperbarui] --> B[Pemeriksaan Otomatis -AI / Kata Terlarang-]
+    B --> C[Ditandai Aman] --> D[Langsung Tayang]
+    B --> E[Ditandai Sensitif / Perlu Tinjauan] --> F[Moderator Review Manual]
+    F --> G1[Konten Disetujui] --> D
+    F --> G2[Konten Dihapus / Diberi Peringatan]
+
+    H[Pembaca Melapor Konten] --> I[Masuk ke Sistem Moderasi]
+    I --> F
+
+
+```
 
 ---
 
@@ -271,11 +324,110 @@ flowchart TD
 
 ### **Revenue Flow Diagram**
 
+```mermaid
+flowchart TD
+    A[Pembaca] --> B1[Beli Koin via Payment Gateway]
+    A --> B2[Donasi Langsung]
+    A --> B3[Langganan Kreator]
+
+    B1 --> C1[Pakai Koin untuk Buka Gembok Karya]
+    B3 --> C2[Akses Konten Eksklusif Langganan]
+
+    C1 --> D1[Kreator Pribadi]
+    C1 --> D2[Inkura -ambil potongan persen-]
+
+    B2 --> E1[Kreator atau Translator]
+    B2 --> E2[Inkura -ambil potongan donasi-]
+
+    B3 --> F1[Kreator]
+    B3 --> F2[Inkura -ambil potongan langganan-]
+
+    subgraph Catatan
+        G1[Untuk Karya Lisensi -semua koin masuk Inkura untuk bayar lisensi-]
+        G2[Translator Lisensi -dapat donasi langsung-]
+    end
+
+```
+
 ### **Donasi & Tip Flow**
+
+```mermaid
+flowchart TD
+    A[Pembaca] --> B[Pilih Menu Donasi atau Tip]
+    B --> C1[Pilih Kreator]
+    B --> C2[Pilih Translator]
+
+    C1 --> D1[Masukkan Jumlah dan Metode Pembayaran]
+    C2 --> D1
+
+    D1 --> E[Proses Lewat Payment Gateway]
+
+    E --> F1[Kreator -terima dana bersih-]
+    E --> F2[Translator -terima dana bersih-]
+    E --> G[Inkura -ambil potongan kecil-]
+
+    subgraph Catatan
+        H[Donasi bersifat opsional dan tanpa pemaksaan]
+        I[Dana langsung tercatat di statistik donasi pengguna]
+    end
+
+```
 
 ### **Gembok (Premium Unlock) Flow**
 
+```mermaid
+flowchart TD
+    A1[Karya Pribadi] --> B1[Kreator -atur harga gembok-]
+    B1 --> C1[Pembaca beli pakai koin]
+    C1 --> D1[Inkura ambil potongan kecil]
+    D1 --> E1[Sisa masuk ke dompet kreator]
+
+    A2[Karya Lisensi] --> B2[Harga gembok ditentukan Inkura]
+    B2 --> C2[Pembaca beli pakai koin atau tonton iklan -opsional-]
+    C2 --> D2[Koin digunakan untuk bayar lisensi]
+    D2 --> E2[Translator tidak digaji langsung di awal]
+    E2 --> F2[Inkura dapat % kecil untuk operasional]
+
+    subgraph Catatan
+        G[Karya Pribadi -tidak ada iklan jika gembok-]
+        H[Karya Lisensi -prioritaskan bayar lisensi terlebih dahulu-]
+    end
+
+```
+
 ### **Revenue Split Diagram**
+
+```mermaid
+flowchart TD
+    A[Sumber Pendapatan] --> B1[Koin Gembok Karya Pribadi]
+    A --> B2[Koin Gembok Karya Lisensi]
+    A --> B3[Donasi / Tip]
+    A --> B4[Langganan Kreator]
+    A --> B5[Penjualan Zine / Merch]
+
+    B1 --> C1[Inkura -ambil % kecil]
+    B1 --> D1[Kreator -terima sisanya-]
+
+    B2 --> C2[Inkura -ambil % untuk lisensi]
+    B2 --> D2[Pembayaran Lisensi -diprioritaskan-]
+    B2 --> E2[Translator -belum digaji di awal, tapi bisa dapat donasi-]
+
+    B3 --> C3[Inkura -ambil % kecil]
+    B3 --> D3[Kreator / Translator -terima langsung sisanya-]
+
+    B4 --> C4[Inkura -ambil % kecil-]
+    B4 --> D4[Kreator -terima sisanya-]
+
+    B5 --> C5[Inkura -ambil % produksi & distribusi-]
+    B5 --> D5[Kreator -terima keuntungan bersih-]
+
+    subgraph Catatan
+        F1[Donasi bisa diarahkan ke kreator atau translator langsung]
+        F2[Proporsi % bisa berubah tergantung kebijakan dan biaya operasional]
+        F3[Pendapatan dari karya lisensi mayoritas digunakan untuk lisensi]
+    end
+
+```
 
 ---
 
