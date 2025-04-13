@@ -5,10 +5,12 @@
 
 ### **Detail**
 
-Desain Logo Inkura 1
+**Desain Logo Inkura 1**
+
 ![Image](https://github.com/user-attachments/assets/6d723138-8859-4646-b9e6-49a98b81e395)
 
-Desain Logo Inkura 2
+**Desain Logo Inkura 2**
+
 ![Image](https://github.com/user-attachments/assets/d8b7d959-2d3d-4538-bd53-194f66be36df)
 
 [Desain Platform Web](linkfigma)
