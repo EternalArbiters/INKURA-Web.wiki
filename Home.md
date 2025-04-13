@@ -3,6 +3,14 @@
 
 ---
 
+### **Detail**
+
+[Prototipe Web](link)
+
+[Diagram dan Flow Inkura](link)
+
+---
+
 ## **1. Konsep Dasar**
 
 **Inkura** adalah sebuah platform digital multifungsi yang dirancang khusus untuk menjadi *rumah ekosistem kreatif* bagi para kreator lokal dan translator legal di Indonesia. Berbeda dari platform baca biasa, Inkura memadukan fungsi penerbitan, komunitas, dan monetisasi ke dalam satu ruang yang saling terintegrasi.
