@@ -417,7 +417,7 @@ Inkura masih dalam tahap awal pembangunan. Semuanya serba kecil, sederhana, dan 
 Kalau kamu suka dunia kreatif, suka open source, atau pengin bantu bikin sesuatu dari awal, kamu bebas banget buat ikutan. Semua open dan kolaboratif. Kita pengin bangun ini bareng-bareng, bareng komunitas juga. Kamu bisa bantu apa aja sesuai skill dan minatmu, Gak harus expert, gak ada deadline, dan gak ada tekanan. Pokoknya ini tempat buat belajar dan tumbuh bareng.
 
 ### Cara Ikut?
-Cek repositori GitHub kami → **[link repo Inkura]**
+Cek repositori GitHub kami → **[link repo Inkura(https://github.com/EternalArbiters/INKURA-Web]**
 
 - Baca wiki, README dan dokumentasi awal
 - Cek issue tracker, atau buka issue baru kalau punya ide
