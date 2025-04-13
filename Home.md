@@ -289,7 +289,7 @@ Inkura akan menghadirkan pengalaman yang lengkap untuk pembaca dan komunitas kre
 
 ### **A. Navigasi & Pembacaan Konten**
 - **UI Mobile-Friendly**  
-  Semua format—komik, light novel, ilustrasi, zine, dsb dapat dibaca dengan nyaman via scroll vertikal atau horizontal.
+  Semua format komik, light novel, ilustrasi, zine, dsb dapat dibaca dengan nyaman via scroll vertikal atau horizontal.
 - **Mode Tonton Anime (Coming Soon)**  
   Penayangan anime berlisensi dari mitra resmi (seperti Muse Indonesia) langsung di platform Inkura.
 
@@ -397,13 +397,13 @@ Berikut adalah beberapa rencana strategis jangka menengah dan panjang:
   Mendukung karya lokal yang potensial untuk berkembang menjadi _Intellectual Property (IP)_ besar melalui kerja sama dengan studio animasi, rumah produksi film, dan pengembang game.
 
 - **Penggunaan AI untuk efisiensi produksi**  
-  Mengembangkan fitur berbasis AI untuk membantu proses editing, proofreading, subtitle, serta QC (Quality Control) terjemahan—mempercepat workflow tanpa mengurangi kualitas.
+  Mengembangkan fitur berbasis AI untuk membantu proses editing, proofreading, subtitle, serta QC (Quality Control) terjemahan, mempercepat workflow tanpa mengurangi kualitas.
 
 - **Print-on-Demand & Distribusi Fisik**  
   Menyediakan sistem pencetakan dan pengiriman merchandise, zine, dan karya kreator dalam bentuk fisik langsung dari platform.
 
 - **Marketplace Jasa Kreatif Internal**  
-  Inkura akan menjadi wadah bagi profesi kreatif seperti ilustrator, penulis, editor, translator, proofreader, typesetter, hingga sound designer—semua bisa ditemukan dan bekerja sama langsung dalam satu ekosistem.
+  Inkura akan menjadi wadah bagi profesi kreatif seperti ilustrator, penulis, editor, translator, proofreader, typesetter, hingga sound designer, semua bisa ditemukan dan bekerja sama langsung dalam satu ekosistem.
 
 - **Penayangan Anime & Drama Legal**  
   Memperluas konten multimedia dengan menghadirkan anime dan drama legal dari hasil kerja sama dengan distributor resmi seperti Muse Indonesia dan lainnya.
