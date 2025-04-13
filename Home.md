@@ -1,3 +1,4 @@
+---
 # **INKURA: Platform Ekosistem Kreator Lokal & Translator Legal**
 
 ---
@@ -282,45 +283,149 @@ Di tahap awal, sistem kerja translator Inkura difokuskan pada kesederhanaan dan 
 
 ---
 
-### 🧩 **6. Fitur Platform (Pengguna Umum)**
+## **6. Fitur Utama (Web & Nanti Mobile)**
 
-- 📱 **UI Mobile Friendly** → semua format scrollable
-- 🔍 **Filter & Rekomendasi Cerdas** → sistem genre, trending, history
-- ❤️ **Bookmark, Like, Share** → komunitas bisa aktif
-- 🗨️ **Komentar Per Chapter** → komunikasi langsung dengan kreator
-- 🧑‍🤝‍🧑 **Forum Komunitas** → diskusi, tanya-jawab, showcase fanart
+Inkura akan menghadirkan pengalaman yang lengkap untuk pembaca dan komunitas kreatif, baik melalui web di tahap awal maupun aplikasi mobile ke depannya. Berikut adalah fitur-fitur utama yang tersedia (atau direncanakan):
 
-### 🚀 **7. Keunggulan Dibanding Platform Lain**
+### **A. Navigasi & Pembacaan Konten**
+- **UI Mobile-Friendly**  
+  Semua format—komik, light novel, ilustrasi, zine, dsb dapat dibaca dengan nyaman via scroll vertikal atau horizontal.
+- **Mode Tonton Anime (Coming Soon)**  
+  Penayangan anime berlisensi dari mitra resmi (seperti Muse Indonesia) langsung di platform Inkura.
 
-| Inkura                                  | Platform Lain (contoh: Webtoon, Mangadex, Wattpad)      |
-|-----------------------------------------|----------------------------------------------------------|
-| 🧩 Banyak Format (Komik, Novel, Zine)    | Biasanya fokus ke 1 format saja                         |
-| 💸 Monetisasi Terbuka & Fleksibel        | Terbatas, sistem tertutup, atau harus lewat agensi     |
-| 📢 Fokus Kreator Lokal                   | Konten lokal unggul, bukan sekadar terjemahan luar     |
-| 🌍 Sistem Translator Legal Berbayar     | Fan translation = ilegal / sering ditake down          |
-| 🤝 Event & Komunitas Aktif              | Tidak semua punya fitur komunitas internal             |
-| 📈 Sistem Ranking & Eksposure           | Punya algoritma untuk dorong kreator baru               |
+### **B. Eksplorasi & Rekomendasi**
+- **Filter Genre, Tag, dan Format**  
+  Mudah mencari karya sesuai selera, mood, atau panjang cerita.
+- **Rekomendasi Cerdas**  
+  Berdasarkan histori bacaan, rating pengguna, dan algoritma tren.
+- **Trending & Highlight Editor**  
+  Menampilkan karya yang sedang ramai dibicarakan dan pilihan kurasi dari tim Inkura.
+
+### **C. Interaksi Sosial**
+- **Komentar Per Chapter**  
+  Pembaca bisa memberi tanggapan langsung ke kreator dan translator.
+- **Sistem Reaksi Cepat**  
+  Emoji atau ekspresi khusus sebagai bentuk apresiasi instan.
+- **Forum Komunitas & Showcase**  
+  Diskusi, kritik karya, pamer fanart, hingga ruang kolaborasi.
+
+### **D. Fitur Koleksi & Dukungan**
+- **Bookmark & History**  
+  Simpan bacaan dan lanjutkan dari mana pun kamu terakhir baca.
+- **Like & Share**  
+  Dukung kreator favorit dan bagikan ke sosial media.
+- **Sistem Donasi**  
+  Untuk kreator dan translator, langsung dari halaman karya.
+
+### **E. Fitur Penayangan Anime (Planned)**
+- **Streaming Anime Legal**  
+  Melalui kerja sama resmi dengan penyedia lisensi (seperti Muse Indonesia).
+- **Subtitle Terjemahan Lokal**  
+  Ditangani translator Inkura secara profesional dan transparan.
+- **Tombol Dukung Translator**  
+  Pembaca bisa memberi donasi langsung ke tim terjemahan.
+
+### **F. Lain-Lain**
+- **Leaderboard & Eksposur Otomatis**  
+  Algoritma akan membantu karya-karya baru naik ke permukaan.
+- **Notifikasi Rilis Baru**  
+  Update chapter, komentar baru, dan notifikasi langganan.
+- **Dark Mode & Custom View**  
+  Pengalaman baca yang nyaman, siang atau malam.
 
 ---
 
-### 🌱 **8. Visi & Misi Jangka Panjang**
-
-#### 🎯 **Visi:**
-> Menjadi **platform kreatif terbesar di Asia Tenggara**, yang mempertemukan kreator, pembaca, dan penerbit dalam ekosistem yang sehat, legal, dan saling menguntungkan.
-
-#### 🧭 **Misi:**
-- Mendorong pertumbuhan industri kreatif lokal
-- Membuka peluang legal untuk fan-translator
-- Menjadi tempat distribusi karya lokal ke pasar global
+> **Note**
+> Setelah sistem penayangan anime berjalan dengan aman dan stabil, Inkura juga berencana memperluas konten hiburan dengan menghadirkan drama legal—baik itu drama Jepang, Korea, China, maupun produksi lokal—sebagai bagian dari ekosistem kreatif yang lebih luas.
 
 ---
 
-### 🔮 **9. Masa Depan Inkura**
+Mantap banget tabel perbandingannya! Udah sangat kuat dan informatif. Aku bantu tambahin beberapa poin keunggulan ekstra yang bisa memperkuat posisi Inkura dibanding platform lain. Ini versi yang sudah diperluas:
 
-- 🤝 **Kerjasama dengan penerbit luar negeri**
-- 🎥 **Adaptasi IP: karya Inkura ke anime, film, game**
-- 🧠 **Fitur AI untuk bantu editor & QC translation**
-- 📦 **Print-on-demand merch langsung dari kreator**
-- 🧾 **Marketplace jasa kreatif (ilustrator, proofreader, layout, dll)**
+---
+
+## **7. Keunggulan Dibanding Platform Lain**
+
+| Inkura                                       | Platform Lain       |
+|----------------------------------------------|----------------------------------------------------------|
+| Banyak Format (Komik, Novel, Zine, dll)    | Biasanya fokus ke 1 format saja                         |
+| Monetisasi Terbuka & Fleksibel             | Terbatas, sistem tertutup, atau harus lewat agensi     |
+| Fokus Kreator Lokal                        | Konten lokal unggul, bukan sekadar terjemahan luar     |
+| Sistem Translator Legal Berbayar & Aman    | Fan translation = ilegal / sering ditake down          |
+| Event & Komunitas Aktif                    | Tidak semua punya fitur komunitas internal             |
+| Sistem Ranking & Eksposure Otomatis        | Punya algoritma untuk dorong kreator baru              |
+| Rencana Penayangan Anime & Drama Legal     | Tidak semua platform mendukung konten video legal      |
+| Zine & Kolaborasi Komunitas                | Jarang ada yang dukung karya kolaboratif tematik       |
+| Sistem Donasi Langsung ke Kreator/Translator| Umumnya tidak tersedia secara langsung di platform     |
+| Bisa Ajukan Lisensi Terjemahan Sendiri     | Translator bisa bantu ajukan lisensi legal             |
+| Premium Chapter Bisa Pakai Iklan (Flexible)| Monetisasi tidak harus 100% berbayar/koin              |
+
+---
+
+## **8. Visi & Misi Jangka Panjang**
+
+### **Visi:**
+> Menjadi **platform kreatif terbesar di Asia Tenggara** yang mempertemukan kreator, pembaca, translator, dan penerbit dalam ekosistem yang sehat, legal, profesional, dan saling menguntungkan.
+
+### **Misi:**
+
+- **Mendorong pertumbuhan industri kreatif lokal**  
+  Menjadi ruang bagi kreator untuk mempublikasikan karya, berkembang, dan mendapatkan penghasilan dari kreativitasnya.
+
+- **Membuka peluang legal dan berkelanjutan untuk fan-translator**  
+  Memberi ruang profesional bagi komunitas penerjemah agar bisa berkarya secara resmi dan diakui.
+
+- **Menjadi platform distribusi utama karya lokal ke pasar global**  
+  Menghubungkan karya Indonesia dan Asia Tenggara ke audiens internasional melalui terjemahan, lisensi, dan ekspansi IP.
+
+- **Membangun teknologi & fitur untuk mendukung ekosistem kreatif modern**  
+  Termasuk sistem monetisasi yang adil, tools produksi, dan ruang komunitas aktif.
+
+- **Mengintegrasikan berbagai bentuk media kreatif ke dalam satu ekosistem**  
+  Dari komik, novel, zine, ilustrasi, hingga penayangan **anime dan drama legal**—semua di satu tempat.
+
+---
+
+## **9. Masa Depan Inkura**
+
+Berikut adalah beberapa rencana strategis jangka menengah dan panjang:
+
+- **Kerjasama dengan penerbit luar negeri**  
+  Membangun jaringan lisensi resmi dari Jepang, Korea, Tiongkok, hingga negara-negara Asia Tenggara lainnya untuk menghadirkan konten legal dan berkualitas tinggi.
+
+- **Adaptasi IP: karya Inkura ke anime, film, dan game**  
+  Mendukung karya lokal yang potensial untuk berkembang menjadi _Intellectual Property (IP)_ besar melalui kerja sama dengan studio animasi, rumah produksi film, dan pengembang game.
+
+- **Penggunaan AI untuk efisiensi produksi**  
+  Mengembangkan fitur berbasis AI untuk membantu proses editing, proofreading, subtitle, serta QC (Quality Control) terjemahan—mempercepat workflow tanpa mengurangi kualitas.
+
+- **Print-on-Demand & Distribusi Fisik**  
+  Menyediakan sistem pencetakan dan pengiriman merchandise, zine, dan karya kreator dalam bentuk fisik langsung dari platform.
+
+- **Marketplace Jasa Kreatif Internal**  
+  Inkura akan menjadi wadah bagi profesi kreatif seperti ilustrator, penulis, editor, translator, proofreader, typesetter, hingga sound designer—semua bisa ditemukan dan bekerja sama langsung dalam satu ekosistem.
+
+- **Penayangan Anime & Drama Legal**  
+  Memperluas konten multimedia dengan menghadirkan anime dan drama legal dari hasil kerja sama dengan distributor resmi seperti Muse Indonesia dan lainnya.
+
+---
+
+##  **Bantu Bangun Inkura Bareng!**
+
+Inkura masih dalam tahap awal pembangunan. Semuanya serba kecil, sederhana, dan masih terus dirancang bareng-bareng. Tapi satu hal yang pasti: ini proyek yang kami harap bisa berguna untuk banyak kreator dan translator lokal di masa depan.
+
+Kalau kamu suka dunia kreatif, suka open source, atau pengin bantu bikin sesuatu dari awal, kamu bebas banget buat ikutan. Semua open dan kolaboratif. Kita pengin bangun ini bareng-bareng, bareng komunitas juga. Kamu bisa bantu apa aja sesuai skill dan minatmu, Gak harus expert, gak ada deadline, dan gak ada tekanan. Pokoknya ini tempat buat belajar dan tumbuh bareng.
+
+### Cara Ikut?
+Cek repositori GitHub kami → **[link repo Inkura]**
+
+- Baca wiki, README dan dokumentasi awal
+- Cek issue tracker, atau buka issue baru kalau punya ide
+- Atau langsung diskusi di kolom komentar repo
+- Kalau bingung, tinggal tanya. Santai aja :D
+
+---
+
+> Kita bangun pelan-pelan. Kalau kamu ikut bantu sekarang, kamu jadi bagian dari akar pohonnya. Bukan cuma numpang buahnya
 
 ---
