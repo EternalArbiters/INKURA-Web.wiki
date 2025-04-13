@@ -6,10 +6,10 @@
 ### **Detail**
 
 Desain Logo Inkura 1
-(https://drive.google.com/file/d/1ucjV1Eri5T5gr1erbvnl-0ewYt0f3vfl/view?usp=sharing)
+![Image](https://github.com/user-attachments/assets/6d723138-8859-4646-b9e6-49a98b81e395)
 
 Desain Logo Inkura 2
-(https://drive.google.com/file/d/1kglNAbGbCgGmw1UWV6yql4beho9XcrQq/view?usp=sharing)
+![Image](https://github.com/user-attachments/assets/d8b7d959-2d3d-4538-bd53-194f66be36df)
 
 [Desain Platform Web](linkfigma)
 
