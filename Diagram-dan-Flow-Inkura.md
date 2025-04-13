@@ -8,12 +8,12 @@
 graph TD
     subgraph Pengguna
         A1[Web Browser]
-        A2[Mobile App |Soon|]
+        A2[Mobile App -Soon-]
     end
 
     subgraph Frontend
-        B1[Next.js Frontend |SSR/CSR|]
-        B2[Static Assets |Image, CSS, JS|]
+        B1[Next.js Frontend -SSR/CSR-]
+        B2[Static Assets -Image, CSS, JS-]
     end
 
     subgraph Backend
@@ -21,22 +21,22 @@ graph TD
         C2[Authentication Service]
         C3[Content Management Service]
         C4[Payment Service]
-        C5[Analytics & Recommendation Engine]
+        C5[Analytics - Recommendation Engine]
     end
 
     subgraph Infrastructure
-        D1[CDN |Cloudflare/Vercel Edge|]
-        D2[Object Storage |S3-compatible|]
-        D3[Database |PostgreSQL/MongoDB|]
-        D4[Cache |Redis|]
-        D5[Queue |e.g. RabbitMQ|]
+        D1[CDN -Cloudflare/Vercel Edge-]
+        D2[Object Storage -S3-compatible-]
+        D3[Database -PostgreSQL/MongoDB-]
+        D4[Cache -Redis-]
+        D5[Queue -e.g. RabbitMQ-]
     end
 
     subgraph Eksternal Services
-        E1[Payment Gateway |Midtrans/Xendit|]
-        E2[Email / Notifikasi |e.g. SMTP/Firebase|]
-        E3[OAuth Provider |Google, Discord|]
-        E4[Licensing Partner / Publisher]
+        E1[Payment Gateway -Midtrans/Xendit-]
+        E2[Email - Notifikasi -e.g. SMTP/Firebase-]
+        E3[OAuth Provider -Google, Discord-]
+        E4[Licensing Partner - Publisher]
     end
 
     %% Arah panah komunikasi
