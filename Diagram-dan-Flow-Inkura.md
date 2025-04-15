@@ -435,7 +435,7 @@ flowchart TD
 
 ### **Rekomendasi Konten Flow**
 
-```
+```mermaid
 flowchart TD
     A[Pengguna Akses Beranda] --> B[Muat Data Preferensi Pengguna]
     B --> C[Ambil Riwayat Baca & Genre Favorit]
@@ -447,7 +447,7 @@ flowchart TD
 ```
 
 ### **Event / Kontes Flow**
-```
+```mermaid
 flowchart TD
     A[Pengumuman Event / Kontes] --> B[Kreator Daftar & Submit Karya]
     B --> C[Verifikasi Awal oleh Tim Inkura]
@@ -458,7 +458,7 @@ flowchart TD
 ```
 
 ### **Forum & Komunitas Flow**
-```
+```mermaid
 flowchart TD
     A[Pengguna Login ke Inkura] --> B[Akses Halaman Forum / Komunitas]
     B --> C[Buat atau Balas Diskusi]
@@ -472,7 +472,7 @@ flowchart TD
 
 ### **Anime/Drama Streaming Flow**
 
-```
+```mermaid
 flowchart TD
     A[Dapatkan Lisensi Resmi dari Mitra atau Publisher] --> B[Terima File Video HD + Metadata]
     B --> C[Proses Subtitle - dari Inkura atau Mitra]
