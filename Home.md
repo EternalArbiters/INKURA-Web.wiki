@@ -15,7 +15,7 @@ Desain Logo Inkura 2
 
 [Desain Platform Mobile/iOS](linkfigma)
 
-[Prototipe Web](link)
+[Prototipe Web](https://inkuraid.vercel.app/)
 
 [Diagram dan Flow Inkura](https://github.com/EternalArbiters/INKURA-Web/wiki/Diagram-dan-Flow-Inkura)
 
