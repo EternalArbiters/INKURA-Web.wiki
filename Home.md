@@ -170,8 +170,7 @@ Inkura menargetkan perluasan format konten ke ranah **audiovisual legal**, denga
 
 ---
 
-### **Target Pasar*
-Great question—ini inti dari strategi pertumbuhan Inkura. Berdasarkan fitur dan fokus Inkura (kreator lokal, translator legal, format multikonten), pasar yang bisa disasar terbagi jadi beberapa segmen utama:
+### **Target Pasar**
 
 ### **1. Konsumen Akhir (End Users / Pembaca / Penonton)**
 #### Target:
