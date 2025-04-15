@@ -170,6 +170,67 @@ Inkura menargetkan perluasan format konten ke ranah **audiovisual legal**, denga
 
 ---
 
+### **Target Pasar*
+Great question—ini inti dari strategi pertumbuhan Inkura. Berdasarkan fitur dan fokus Inkura (kreator lokal, translator legal, format multikonten), pasar yang bisa disasar terbagi jadi beberapa segmen utama:
+
+### **1. Konsumen Akhir (End Users / Pembaca / Penonton)**
+#### Target:
+- **Remaja hingga dewasa muda (15–35 tahun)**  
+- Penggemar komik, light novel, zine, anime, dan drama
+- Pengguna yang suka membaca dalam bahasa lokal atau mencari konten legal
+- Komunitas fandom yang menghargai kualitas dan akses legal
+
+#### Pain Points yang bisa Inkura jawab:
+- Sulit menemukan konten legal & berkualitas dalam bahasa lokal
+- Ingin mendukung kreator favorit langsung
+- Kurangnya platform all-in-one untuk berbagai jenis media (komik, novel, anime)
+
+### **2. Kreator Lokal (Penulis, Illustrator, Komikus, Animator Indie)**
+#### Target:
+- Indie artist dan penulis muda
+- Kreator yang belum punya wadah untuk monetisasi karya
+- Komikus yang ingin memperluas jangkauan tanpa harus self-publish manual
+
+#### Kebutuhan mereka:
+- Platform publikasi yang adil
+- Statistik pembaca dan sistem royalti
+- Komunitas dan dukungan teknis (tools, feedback, promosi)
+
+### **3. Translator Legal / Editor**
+#### Target:
+- Penerjemah lepas (freelance)
+- Komunitas fansub / fantrans yang ingin beralih ke jalur resmi
+- Editor bahasa & proofreader
+
+#### Yang Inkura bisa tawarkan:
+- Proyek legal dengan kontrak dan kompensasi
+- Workspace kolaboratif untuk tim terjemahan
+- Jalur karier resmi dari hobi ke profesi
+
+### **4. Penerbit & Pemegang Lisensi**
+#### Target:
+- Penerbit kecil-menengah yang ingin digitalisasi
+- Agensi konten dari Jepang, Korea, China, dll
+- Studio indie yang ingin distribusi konten video legal
+
+#### Kebutuhan mereka:
+- Platform distribusi yang transparan dan legal
+- Laporan performa & royalti
+- Kolaborasi dengan kreator dan penerjemah lokal
+
+### **5. Komunitas & Supporter**
+#### Target:
+- Penggemar berat (fans yang ingin dukung langsung)
+- Komunitas yang aktif dalam diskusi, event, dan rekomendasi karya
+- Kolektor merchandise, zine, artbook, dll
+
+#### Yang bisa Inkura fasilitasi:
+- Sistem tip jar / dukungan
+- Akses eksklusif & early access
+- Forum komunitas dan event digital
+
+---
+
 ## **4. Sistem Monetisasi (Kreator & Translator)**
 
 Inkura memberikan berbagai jalur monetisasi bagi kreator dan translator, dengan tetap menjaga sistem yang legal, berkelanjutan, dan adil. Sistem ini terbagi menjadi beberapa kategori utama:
