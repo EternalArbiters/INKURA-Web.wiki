@@ -435,10 +435,52 @@ flowchart TD
 
 ### **Rekomendasi Konten Flow**
 
+```
+flowchart TD
+    A[Pengguna Akses Beranda] --> B[Muat Data Preferensi Pengguna]
+    B --> C[Ambil Riwayat Baca & Genre Favorit]
+    C --> D[Analisis Konten Trending & Popular]
+    D --> E[Gabungkan Data: Genre + Trending + History]
+    E --> F[Tampilkan Rekomendasi Personalisasi]
+    F --> G[Pengguna Klik Salah Satu Karya]
+    G --> H[Update Riwayat & Feedback Sistem]
+```
+
 ### **Event / Kontes Flow**
+```
+flowchart TD
+    A[Pengumuman Event / Kontes] --> B[Kreator Daftar & Submit Karya]
+    B --> C[Verifikasi Awal oleh Tim Inkura]
+    C --> D[Karya Tampil di Halaman Voting / Penjurian]
+    D --> E[Penilaian oleh Voting Pengguna dan/atau Juri]
+    E --> F[Rekap Nilai & Tentukan Pemenang]
+    F --> G[Umumkan Pemenang & Distribusi Hadiah]
+```
 
 ### **Forum & Komunitas Flow**
+```
+flowchart TD
+    A[Pengguna Login ke Inkura] --> B[Akses Halaman Forum / Komunitas]
+    B --> C[Buat atau Balas Diskusi]
+    B --> D[Upload Fanart atau Konten Komunitas]
+    C --> E[Diskusi Dilihat & Dibalas oleh Pengguna Lain]
+    D --> F[Fanart Ditampilkan di Galeri / Thread]
+    E --> G[Moderasi oleh Admin jika Perlu]
+    F --> G
+    G --> H[Konten Tervalidasi & Jadi Bagian dari Ekosistem Komunitas]
+```
 
 ### **Anime/Drama Streaming Flow**
+
+```
+flowchart TD
+    A[Dapatkan Lisensi Resmi dari Mitra atau Publisher] --> B[Terima File Video HD + Metadata]
+    B --> C[Proses Subtitle - dari Inkura atau Mitra]
+    C --> D[Integrasi dengan Pemutar Video di Platform]
+    D --> E[Tentukan Jadwal Penayangan]
+    E --> F[Episode Tayang di Halaman Streaming Inkura]
+    F --> G[Pengguna Bisa Nonton dengan Subtitle]
+    G --> H[Statistik & Feedback untuk Evaluasi]
+```
 
 ---
